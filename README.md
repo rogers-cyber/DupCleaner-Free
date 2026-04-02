@@ -149,7 +149,8 @@ If you find this tool useful:
 
 ## 📷 Preview
 
-*(Add screenshots here in your repo for better presentation)*
+<img alt="DupCleaner-Free" src="https://github.com/rogers-cyber/DupCleaner-Free/blob/main/DupCleaner-Free%20-%20Main%20Interface.jpg" />
+<img alt="DupCleaner-Free" src="https://github.com/rogers-cyber/DupCleaner-Free/blob/main/DupCleaner-Free%20-%20Live%20%26%20Log.jpg" />
 
 ---
 
